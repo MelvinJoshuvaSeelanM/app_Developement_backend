@@ -1,0 +1,64 @@
+# Test API Endpoints
+
+### Health Check
+GET http://localhost:8080/api/test/health
+
+### Register User
+POST http://localhost:8080/auth/register
+Content-Type: application/json
+
+{
+  "username": "testuser",
+  "email": "test@example.com",
+  "password": "password123"
+}
+
+### Login User
+POST http://localhost:8080/auth/login
+Content-Type: application/json
+
+{
+  "username": "testuser",
+  "password": "password123"
+}
+
+### Get All Users
+GET http://localhost:8080/api/users
+
+### Create User (Direct)
+POST http://localhost:8080/api/users
+Content-Type: application/json
+
+{
+  "username": "directuser",
+  "email": "direct@example.com",
+  "password": "password123",
+  "role": "USER"
+}
+
+### Get All Customers
+GET http://localhost:8080/api/customers
+
+### Create Customer
+POST http://localhost:8080/api/customers
+Content-Type: application/json
+
+{
+  "name": "John Doe",
+  "email": "john@example.com",
+  "phone": "1234567890"
+}
+
+### Get All Facilities
+GET http://localhost:8080/api/facilities
+
+### Create Facility
+POST http://localhost:8080/api/facilities
+Content-Type: application/json
+
+{
+  "name": "Swimming Pool",
+  "description": "Olympic size swimming pool",
+  "capacity": 50,
+  "pricePerHour": 25.00
+}
